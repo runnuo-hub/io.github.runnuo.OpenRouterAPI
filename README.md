@@ -6,7 +6,8 @@ This repository maintains the Nuo Hub distribution recipe for `io.github.runnuo.
 
 - [Package recipe](package.toml) records the runtime ID, version, server digest and content hashes.
 - [Listing](metainfo.toml) supplies the display name, summary and developer namespace.
-- [Nuo Hub](https://runnuo-hub.github.io/registry/) distributes approved builds. Open **Plugins → Discover** in a compatible Nuo Desktop build and search for `openrouter-api`.
+- [Provider icon](icon.png) and [source and preparation notes](ICON.md).
+- [Nuo Hub](https://runnuo-hub.github.io/registry/) distributes approved builds. Open **Extensions** in a compatible Nuo Desktop build and search for `openrouter-api`.
 
 ## Updates
 
