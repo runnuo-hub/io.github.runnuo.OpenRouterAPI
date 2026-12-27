@@ -2,7 +2,7 @@
 
 OpenRouter multi-vendor gateway with normalized reasoning and key quota
 
-This repository maintains the Nuo Hub distribution recipe for `com.hihusky.OpenRouterAPI` on Linux x86-64. Desktop identifies this package as `openrouter-api`. The publisher maintains the implementation separately.
+This repository maintains the Nuo Hub distribution recipe for `io.github.runnuo.OpenRouterAPI` on Linux x86-64. Desktop identifies this package as `openrouter-api`. The publisher maintains the implementation separately.
 
 - [Package recipe](package.toml) records the runtime ID, version, server digest and content hashes.
 - [Listing](metainfo.toml) supplies the display name, summary and developer namespace.

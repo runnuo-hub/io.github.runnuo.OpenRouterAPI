@@ -1,5 +1,5 @@
 schema = 1
-id = "com.hihusky.OpenRouterAPI"
+id = "io.github.runnuo.OpenRouterAPI"
 runtime_id = "openrouter-api"
 kind = "provider"
 version = "0.0.1"

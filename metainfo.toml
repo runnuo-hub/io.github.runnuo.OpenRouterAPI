@@ -1,5 +1,5 @@
 schema = 1
-id = "com.hihusky.OpenRouterAPI"
+id = "io.github.runnuo.OpenRouterAPI"
 name = "OpenRouter API"
 summary = "OpenRouter multi-vendor gateway with normalized reasoning and key quota"
-developer = "com.hihusky"
+developer = "io.github.runnuo"
