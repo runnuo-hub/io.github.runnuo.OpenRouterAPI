@@ -1,0 +1,5 @@
+schema = 1
+id = "com.hihusky.OpenRouterAPI"
+name = "OpenRouter API"
+summary = "OpenRouter multi-vendor gateway with normalized reasoning and key quota"
+developer = "com.hihusky"

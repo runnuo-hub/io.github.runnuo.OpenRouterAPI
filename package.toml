@@ -1,0 +1,11 @@
+schema = 1
+id = "com.hihusky.OpenRouterAPI"
+runtime_id = "openrouter-api"
+kind = "provider"
+version = "0.0.1"
+target = "linux-x86_64"
+digest = "310ce800faad67aa48aaa5fcee41d84b50a1631c0e7fcff503619461292146f9"
+
+[files]
+"provider.toml" = "39d9231ad5b4f02690d3f6d0838a5030d8911532186980d85d8a30c63e387274"
+"plugin.wasm" = "d14469fadf00a7b3be95fbf78e15d872a918b5cf03a99c69cab5d4c13fba60a7"
